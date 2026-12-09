@@ -1,0 +1,16 @@
+{
+  "build": "bcnr-1797d2",
+  "stack": [
+    "ruby",
+    "bash",
+    "typescript",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 651,
+  "rev": "zvgx-967f"
+}
