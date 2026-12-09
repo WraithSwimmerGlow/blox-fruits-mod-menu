@@ -1,0 +1,5 @@
+# blox-fruits-notes gems (build bcnr-1797d2)
+source "https://rubygems.org"
+
+gem "rspec"
+# bksx-b2d4
