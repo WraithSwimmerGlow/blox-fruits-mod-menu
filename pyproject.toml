@@ -1,0 +1,17 @@
+[project]
+name = "blox-fruits-notes"
+version = "0.3.0"
+description = "Sample preset printer for Blox Fruits"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+blox-fruits-notes = "blox_fruits_mod_menu.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# rv6v-2656
